@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="shortcut icon" href="/favicon.ico?v=1" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <title>Cristian Vélez</title>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="#" class="logo">Portfolio</a>
+    <div class="menu-icon" id="menu-icon">
+      <i class='bx bx-menu'></i>
+    </div>
+    <ul>
+      <li><a href="#home" data-i18n="nav_home">Home</a></li>
+      <li><a href="#about" data-i18n="nav_about">About</a></li>
+      <li><a href="#portfolio" data-i18n="nav_portfolio">Portfolio</a></li>
+      <li><a href="#service" data-i18n="nav_service">Service</a></li>
+      <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+    </ul>
+    <button id="lang-toggle" class="lang-btn">
+      <img id="lang-flag" src="assets/En.png" alt="Idioma" style="height: 2.2em; width: auto; vertical-align: middle;" />
+    </button>
+  </nav>
+
+    <div class="bars-animation">
+            <div class="bar" style="--i:6;"></div>
+            <div class="bar" style="--i:5;"></div>
+            <div class="bar" style="--i:4;"></div>
+            <div class="bar" style="--i:3;"></div>
+            <div class="bar" style="--i:2;"></div>
+            <div class="bar" style="--i:1;"></div>
+    </div>
+
+    <section class="home" id="home">
+        <div class="home-info">
+            <h1 data-i18n="home_title">D&V Bank</h1>
+            <h2>
+                <span data-i18n="home_we_are" class="static-span">soy</span>
+                <span style="--i:2" data-i18n="home_span1" data-text="CEO en Sistemas NFC" class="animated-span">f1</span>
+                <span style="--i:1" data-i18n="home_span2" data-text="Empresario" class="animated-span">f2</span>
+            </h2>
+            <p data-i18n="home_desc">
+              We are not just a bank. We are the evolution of how you understand and use your money.</p>
+            <div class="btn-sci">
+        <a href="#" class="btn" data-i18n="home_save_contact">Save Contact</a>
+        <div class="sci">
+          <a href="https://wa.me/573006051506" target="_blank" title="Enviar WhatsApp">
+            <i class='bx bxl-whatsapp' ></i>
+          </a>
+          <a href="https://www.instagram.com/sistemas.nfc" target="_blank">
+            <i class='bx bxl-instagram'></i>
+          </a>
+          <a href="https://www.sistemasnfc.com" target="_blank" title="Visitar sitio web">
+            <i class='bx bx-globe'></i>
+          </a>
+        </div>
+            </div>
+        </div>
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="/assets/CristianProfile.webp" alt="logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-img">
+        <img src="assets/logonfc.webp" alt="profile" />
+      </div>
+      <div class="about-content">
+        <h2 class="heading" data-i18n="about_title">About <span class="bg-gradient-1">Us</span></h2>
+        <p data-i18n="about_desc">
+          
+        </p>
+        <a href="#contacto">
+          <button class="btn" data-i18n="about_btn">Contact me</button>
+        </a>
+      </div>
+    </section>
+
+    <section id="portfolio" class="projects">
+  <h2 class="heading" data-i18n="projects_title"><span class="bg-gradient-1"></span></h2>
+      <div class="projects-box">
+        <div class="project-card">
+          <img src="/assets/logoSis.png" alt="logo">
+          <h3 data-i18n="project1_title"></h3>
+          <p data-i18n="project1_desc">
+            
+          </p>
+        </div>
+        <div class="project-card">
+          <img src="/assets/velour.webp" alt="eco">
+          <h3 data-i18n="project2_title"></h3>
+          <p data-i18n="project2_desc">
+            
+          </p>
+        </div>
+        <div class="project-card">
+            <img src="/assets/logo-rhinovb.jpeg" alt="solutions">
+            <h3 data-i18n="project3_title"></h3>
+            <p data-i18n="project3_desc">
+              
+            </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="service">
+  <h2 class="heading" data-i18n="services_title"></h2>
+      <div class="services-container">
+          <div class="service-box">
+            <div class="service-info">
+              <i class='bx bx-chat'></i>
+              <h4 data-i18n="service1_title"></h4>
+              <p data-i18n="service1_desc">
+                
+              </p>
+            </div>
+          </div>
+          <div class="service-box">
+            <div class="service-info">
+                <i class='bx bx-edit'></i>
+                <h4 data-i18n="service2_title"></h4>
+                <p data-i18n="service2_desc">
+                 
+                </p>
+            </div>
+          </div>
+           <div class="service-box">
+            <div class="service-info">
+                <i class='bx bx-bar-chart-alt-2'></i>
+                <h4 data-i18n="service3_title"></h4>
+                <p data-i18n="service3_desc">
+                  
+                </p>
+            </div>
+          </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="heading" data-i18n="contact_title">Contact <span class="bg-gradient-1">Us</span></h2>
+      <div class="contact-content">
+        <div class="social-icons">
+          <ul>
+            <li>
+              <a href="https://wa.me/573006051506" target="_blank" title="Send WhatsApp">
+                <i class='bx bxl-whatsapp' ></i>
+              </a>
+              <span class="tag-contact" data-i18n="contact_phone">336 473 9727</span>
+            </li>
+            <li>
+              <a href="https://www.sistemasnfc.com" target="_blank">
+                <i class='bx bx-globe'></i>
+              </a>
+              <span class="tag-contact" data-i18n="contact_web">sistemasnfc.com</span>
+            </li>
+            <li>
+              <a href="https://instagram.com/sistemas.nfc" target="_blank">
+                <i class='bx bxl-instagram'></i>
+              </a>
+              <span class="tag-contact" data-i18n="contact_instagram">@sistemas.nfc</span>
+            </li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="input-box">
+            <input type="text" name="name" placeholder="Tu Nombre" data-i18n-placeholder="form_name" required>
+          </div>
+          <div class="input-box">
+            <input type="tel" name="phone" placeholder="Tu Teléfono" data-i18n-placeholder="form_phone" required>
+          </div>
+          <div class="input-box">
+            <input type="email" name="email" placeholder="Tu Correo" data-i18n-placeholder="form_email" required>
+          </div>
+          <div class="input-box">
+            <input type="text" name="company" placeholder="Tu Empresa" data-i18n-placeholder="form_company" required>
+          </div>
+          <button type="submit" class="btn" data-i18n="form_send">Enviar Mensaje</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+  <p class="copyright" data-i18n="footer_copy">&copy; Sistemas NFC 2025</p>
+    </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+    //traslates const
+    const translations = {
+
+      en: {
+            nav_home: "Home",
+            nav_about: "About",
+            nav_portfolio: "Portfolio",
+            nav_service: "Services",
+            nav_contact: "Contact",
+
+            home_title: "Cristian Velez",
+            home_we_are: "I am",
+            home_span1: "Commercial Advisor",
+            home_span2: "Entrepreneur",
+            home_desc: "We design more than prints, we create connections",
+            home_save_contact: "Save Contact",
+
+            about_title: "<span class='bg-gradient-1'>About Us</span>",
+            about_desc: "I am Cristian Velez, entrepreneur and Commercial Advisor at Sistemas NFC. At Sistemas NFC, we enhance the way you connect with clients and teams, transforming conventional contact into intelligent experiences",
+            about_btn: "Contact me",
+
+            projects_title: "Featured <span class='bg-gradient-1'>Projects</span>",
+            project1_title: "Sistemas Litográficos",
+            project1_desc: "Printing company specialized in editorial, packaging, advertising, corporate and outdoor solutions with over 25 years of experience.",
+            project1_img: "sistemas-litograficos.jpg",
+            project1_link: "https://www.sistemaslitograficos.com.co",
+
+            project2_title: "Velour Vitalize",
+            project2_desc: "Hair care brand that transforms hair care through natural, effective and authentic products.",
+            project2_img: "velour.jpg",
+            project2_link: "https://velourvitalize.com",
+
+            project3_title: "Rhino Paint",
+            project3_desc: "Professional painting company offering comprehensive services: premium paint sales, interior/exterior painting and wall repair.",
+            project3_img: "rhino-paint.jpg",
+            project3_link: "https://rhinopaintt.com",
+
+            services_title: "Services",
+            service1_title: "Strategic Consulting",
+            service1_desc: "We guide you in implementing NFC technology to optimize client connections and enhance your digital presence.",
+            service2_title: "Total Customization",
+            service2_desc: "We design fully customized NFC cards and landing pages with your brand's visual identity.",
+            service3_title: "Tracking and Optimization",
+            service3_desc: "Real-time monitoring of your digital connections to maximize the impact of your networking strategies.",
+            service4_title: "Business Consulting",
+            service4_desc: "Advisory services for companies and professionals seeking growth in the financial industry.",
+
+            contact_title: "Contact <span class='bg-gradient-1'>Me Now</span>",
+            contact_phone: "+57 300 6051506",
+            contact_email: "",
+            contact_web: "sistemasnfc.com",
+            contact_instagram: "@sistemas.nfc",
+
+            form_name: "Your Name",
+            form_phone: "Your Phone",
+            form_email: "Your Email",
+            form_company: "Your Company",
+            form_send: "Send Message",
+
+            footer_copy: "© Sebastian Sanchez - Sistemas NFC 2025"
+          },
+
+      es: {
+            nav_home: "Inicio",
+            nav_about: "Acerca",
+            nav_portfolio: "Portafolio",
+            nav_service: "Servicios",
+            nav_contact: "Contacto",
+
+            home_title: "Cristian Vélez",
+            home_we_are: "Soy",
+            home_span1: "Asesor Comercial",
+            home_span2: "Empresario",
+            home_desc: "Diseñamos mas que impresiones,creamos conexiones",
+            home_save_contact: "Guardar contacto",
+
+            about_title: "<span class='bg-gradient-1'>Sobre nosotros</span>",
+            about_desc: "Soy Cristian Vélez, empresario y Asesor Comercial de Sistemas NFC. En Sistemas NFC, potenciamos la forma en que te conectas con clientes y equipos, transformando el contacto convencional en experiencias inteligentes",
+            about_btn: "Contáctame",
+
+            projects_title: "Proyectos <span class='bg-gradient-1'>Destacados</span>",
+            project1_title: "Sistemas Litográficos",
+            project1_desc: "Empresa especializada en soluciones de impresión editorial, empaques, publicidad, corporativo y exteriores con más de 25 años de experiencia.",
+            project1_img: "sistemas-litograficos.jpg",
+            project1_link: "https://www.sistemaslitograficos.com.co",
+
+            project2_title: "Velour Vitalize",
+            project2_desc: "Marca de cuidado capilar que transforma el cuidado del cabello a través de productos naturales, efectivos y auténticos.",
+            project2_img: "velour.jpg",
+            project2_link: "https://velourvitalize.com",
+
+            project3_title: "Rhino Paint",
+            project3_desc: "Empresa de pintura profesional que ofrece servicios integrales: venta de pinturas premium, pintura interior/exterior y reparación de paredes.",
+            project3_img: "rhino-paint.jpg",
+            project3_link: "https://rhinopaintt.com",
+
+            services_title: "Servicios",
+            service1_title: "Asesoría Estratégica",
+            service1_desc: "Te guiamos en la implementación de tecnología NFC para optimizar la conexión con tus clientes y potenciar tu presencia digital.",
+            service2_title: "Personalización Total",
+            service2_desc: "Diseñamos tarjetas NFC y páginas de aterrizaje completamente personalizadas con la identidad visual de tu marca.",
+            service3_title: "Trazabilidad y Optimización",
+            service3_desc: "Monitoreo en tiempo real de tus conexiones digitales para maximizar el impacto de tus estrategias de networking.",
+            service4_title: "Consultoría Empresarial",
+            service4_desc: "Asesoría para empresas y profesionales que buscan crecer en la industria financiera.",
+
+            contact_title: "Contáctame <span class='bg-gradient-1'>Ahora</span>",
+            contact_phone: "+57 300 6051506",
+            contact_email: "",
+            contact_web: "sistemasnfc.com",
+            contact_instagram: "@sistemas.nfc",
+
+            form_name: "Tu Nombre",
+            form_phone: "Tu Teléfono",
+            form_email: "Tu Correo",
+            form_company: "Tu Empresa",
+            form_send: "Enviar Mensaje",
+
+            footer_copy: "© Sebastian Sanchez - Sistemas NFC 2025"
+          }
+
+    };
+
+  let currentLang = 'es';
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang][key]) {
+          // Si es un span animado, actualiza también el data-text
+          if (el.hasAttribute('data-text')) {
+            el.setAttribute('data-text', translations[lang][key]);
+            el.textContent = translations[lang][key];
+          } else if (key.includes('title') || key.includes('projects_title') || key.includes('about_title') || key.includes('contact_title')) {
+            el.innerHTML = translations[lang][key];
+          } else {
+            el.textContent = translations[lang][key];
+          }
+        }
+      });
+      // Traducción de placeholders
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (translations[lang][key]) {
+          el.placeholder = translations[lang][key];
+        }
+      });
+      const flagImg = document.getElementById('lang-flag');
+      if (flagImg) {
+        flagImg.src = lang === 'en' ? 'assets/En.png' : 'assets/Es.png';
+        flagImg.alt = lang === 'en' ? 'Español' : 'English';
+      }
+    }
+
+    document.getElementById('lang-toggle').addEventListener('click', function() {
+      setLanguage(currentLang === 'en' ? 'es' : 'en');
+    });
+
+  // Inicializa en español
+  setLanguage('es');
+</script>
+
+</body>
+</html>
